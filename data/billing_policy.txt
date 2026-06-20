@@ -1,0 +1,12 @@
+Billing Policy
+
+Refund requests must be reviewed by a human support agent.
+
+Duplicate charges require manual investigation.
+
+Customers should provide:
+- Transaction ID
+- Payment date
+- Amount charged
+
+Refund approval cannot be automated.
